@@ -1,0 +1,11 @@
+# github initial
+.gitattributes  
+# all inputs
+input*
+output*  
+#onnx 
+onnx*
+u2net.onnx
+# vscode
+/.vscode  
+bg_remover
